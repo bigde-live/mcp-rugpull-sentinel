@@ -3,6 +3,8 @@
 [![AgentTrustLabs Verified](https://agenttrustlabs.com/badge/rugpull-bigde-live-mcp.svg)](https://agenttrustlabs.com/verify/rugpull-bigde-live-mcp)
 [![Live Scanner](https://img.shields.io/badge/Live_Scanner-rugpull.bigde.live-0f172a)](https://rugpull.bigde.live)
 [![MCP Trust Registry](https://img.shields.io/badge/Registry-AgentTrustLabs_(667%2B_Servers)-10b981)](https://agenttrustlabs.com)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-bigde-live-mcp-rugpull-sentinel-472c23a4/badge.svg)](https://www.tensorblock.co/mcp/servers/github-bigde-live-mcp-rugpull-sentinel-472c23a4)
+
 
 **Anti-Tool-Poisoning & Anti-Rug-Pull Security Suite for Model Context Protocol (MCP) Servers.**
 
