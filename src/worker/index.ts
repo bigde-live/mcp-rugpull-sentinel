@@ -636,6 +636,9 @@ function withSecurityHeaders(resp: Response, pathname: string): Response {
   if (!headers.has('X-Frame-Options') && !csp.includes('frame-ancestors') && pathname !== '/mcp-app.html') {
     headers.set('X-Frame-Options', 'SAMEORIGIN');
   }
+  if (resp.status === 401 || pathname === '/mcp' || pathname.startsWith('/api/')) {
+    headers.set('X-Robots-Tag', 'noindex, nofollow');
+  }
   return new Response(resp.body, { status: resp.status, statusText: resp.statusText, headers });
 }
 

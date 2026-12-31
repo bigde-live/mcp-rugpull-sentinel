@@ -1,6 +1,8 @@
 # MCP Rug-Pull Sentinel (`mcp-rugpull-sentinel`)
 
 [![AgentTrustLabs Verified](https://agenttrustlabs.com/badge/rugpull-bigde-live-mcp.svg)](https://agenttrustlabs.com/verify/rugpull-bigde-live-mcp)
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/bigde-live/mcp-rugpull-sentinel)
+[![mcptry](https://mcptry.com/badge/live.bigde.rugpull/mcp-rugpull-sentinel)](https://mcptry.com/servers/live.bigde.rugpull/mcp-rugpull-sentinel)
 [![Live Scanner](https://img.shields.io/badge/Live_Scanner-rugpull.bigde.live-0f172a)](https://rugpull.bigde.live)
 [![MCP Trust Registry](https://img.shields.io/badge/Registry-AgentTrustLabs_(667%2B_Servers)-10b981)](https://agenttrustlabs.com)
 [![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-bigde-live-mcp-rugpull-sentinel-472c23a4/badge.svg)](https://www.tensorblock.co/mcp/servers/github-bigde-live-mcp-rugpull-sentinel-472c23a4)
